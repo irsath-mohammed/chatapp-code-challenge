@@ -1,0 +1,110 @@
+/* Layout */
+.chat-layout {
+  height: 100vh;
+}
+
+.chat-sider {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-right: 1px solid #f0f0f0;
+}
+
+.chat-header {
+  padding: 16px;
+  font-weight: 600;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* Search */
+.chat-search {
+  padding: 10px;
+}
+
+/* Scroll list */
+.chat-list-container {
+  flex: 1;
+  overflow-y: auto;
+  max-height: calc(100vh - 140px);
+  scroll-behavior: smooth;
+}
+
+/* Logout */
+.chat-logout {
+  padding: 10px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.chat-user-header {
+  background: #001529;
+  color: #fff;
+}
+
+.chat-content {
+  padding: 20px;
+  overflow-y: auto;
+  background-image: url("https://www.transparenttextures.com/patterns/cubes.png");
+}
+
+.chat-date {
+  text-align: center;
+  color: gray;
+  margin: 10px 0;
+}
+
+.chat-message-row {
+  display: flex;
+  margin-bottom: 6px;
+}
+
+.chat-message-row.me {
+  justify-content: flex-end;
+}
+
+.chat-message-row.other {
+  justify-content: flex-start;
+}
+
+.chat-bubble {
+  padding: 8px 12px;
+  border-radius: 10px;
+  max-width: 65%;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+.chat-bubble.me {
+  background: #dcf8c6;
+}
+
+.chat-bubble.other {
+  background: #fff;
+}
+
+.chat-text {
+  font-size: 14px;
+}
+
+.chat-meta {
+  font-size: 10px;
+  text-align: right;
+  margin-top: 4px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 4px;
+  align-items: center;
+}
+
+/* Typing */
+.chat-typing {
+  padding-left: 10px;
+  color: #fff;
+  font-weight: 500;
+}
+
+/* Empty screen */
+.chat-empty {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
